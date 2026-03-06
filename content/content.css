@@ -1,0 +1,127 @@
+/* Distraction-Free Instagram: hide and lock styles */
+
+/* Completely hidden (OFF) */
+.df-ig-hidden {
+  display: none !important;
+}
+
+/* Blurred + lock overlay (LOCKED) */
+.df-ig-locked {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.df-ig-locked .df-ig-media-wrap {
+  filter: blur(10px);
+  pointer-events: none;
+  user-select: none;
+}
+
+.df-ig-locked .df-ig-lock-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  z-index: 10;
+}
+
+.df-ig-locked .df-ig-lock-overlay svg {
+  width: 48px;
+  height: 48px;
+  fill: #fff;
+  opacity: 0.9;
+}
+
+/* DM Only: hide nav items except Messages */
+.df-ig-nav-hidden {
+  display: none !important;
+}
+
+/* Password modal */
+.df-ig-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  z-index: 2147483646;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.df-ig-modal {
+  background: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  min-width: 320px;
+  max-width: 90vw;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+}
+
+.df-ig-modal h3 {
+  margin: 0 0 16px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.df-ig-modal input[type="password"],
+.df-ig-modal input[type="text"] {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 16px;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.df-ig-modal .error {
+  color: #ed4956;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.df-ig-modal .modal-actions {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+
+.df-ig-modal button {
+  padding: 8px 16px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #dbdbdb;
+  background: #fff;
+  cursor: pointer;
+}
+
+.df-ig-modal button.primary {
+  background: #0095f6;
+  border-color: #0095f6;
+  color: #fff;
+}
+
+.df-ig-modal .forgot-link {
+  font-size: 13px;
+  color: #0095f6;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.df-ig-modal.shake {
+  animation: df-ig-shake 0.4s ease;
+}
+
+@keyframes df-ig-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}

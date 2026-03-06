@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <h1>Distraction-Free Instagram</h1>
+    <p class="profile-row">Profile: <strong id="profile-name">—</strong></p>
+    <div class="mode-section">
+      <label>Mode</label>
+      <div class="toggle-row">
+        <span class="mode-label" id="mode-label">Normal</span>
+        <button type="button" id="mode-toggle" class="toggle-btn" aria-pressed="false">DM Only</button>
+      </div>
+    </div>
+    <div class="section">
+      <label>Quick settings</label>
+      <div class="content-toggles">
+        <div class="row">
+          <span>Posts</span>
+          <div class="btn-group" data-type="posts">
+            <button type="button" data-state="off">OFF</button>
+            <button type="button" data-state="locked">LOCKED</button>
+            <button type="button" data-state="on">ON</button>
+          </div>
+        </div>
+        <div class="row">
+          <span>Reels</span>
+          <div class="btn-group" data-type="reels">
+            <button type="button" data-state="off">OFF</button>
+            <button type="button" data-state="locked">LOCKED</button>
+            <button type="button" data-state="on">ON</button>
+          </div>
+        </div>
+        <div class="row">
+          <span>Stories</span>
+          <div class="btn-group" data-type="stories">
+            <button type="button" data-state="off">OFF</button>
+            <button type="button" data-state="locked">LOCKED</button>
+            <button type="button" data-state="on">ON</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="actions">
+      <button type="button" id="btn-settings">Full settings</button>
+      <button type="button" id="btn-help">Help & report issues</button>
+    </div>
+    <p class="tos-disclaimer">Not affiliated with Instagram. Use at your own risk; may violate Instagram's ToS.</p>
+  </div>
+  <script src="../utils/storage.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
